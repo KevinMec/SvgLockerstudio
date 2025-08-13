@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botón con SVG, Hover y Esquinas Curvas</title>
+    <style>
+        .boton-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+        }
+
+        .boton {
+            border: 1px solid grey;
+            padding: 30px 30px 10px 30px; /* Cambia el padding inferior de 30px a 10px */
+            cursor: pointer;
+            text-align: center;
+            transition: background-color 0.3s ease, border-color 0.3s ease, fill 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            border-radius: 40px; /* Igual que el ejemplo */
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .boton-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .boton-text {
+            font-family: sans-serif;
+            font-size: 17px;
+            color: #000;
+            font-weight: bold;
+            margin-top: 10px;
+            margin-bottom: 0; /* Reduce el espacio debajo del texto */
+            padding-top: 0;
+            padding-bottom: 0; /* Asegura que no haya espacio extra abajo */
+        }
+
+        .boton:hover {
+            background-color: #bdbdbd;
+            border-color: #666;
+        }
+
+        .boton:hover svg path {
+            fill: #333;
+        }
+    </style>
+</head>
+<body>
+
+<div class="boton-container">
+    <a href="#" class="boton">
+        <div class="boton-content">
+            <!-- SVG Furniture -->
+            <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                width="130px" height="120px" viewBox="0 0 490 490" style="enable-background:new 0 0 490 490;" xml:space="preserve">
+                <g>
+                    <g>
+                        <g>
+                            <path d="M480,220H300V10c0-5.522-4.477-10-10-10H10C4.477,0,0,4.478,0,10v470c0,5.522,4.477,10,10,10h265c5.523,0,10-4.478,10-10
+                                v-30h120v30c0,5.522,4.477,10,10,10h35c5.523,0,10-4.478,10-10v-30h5c5.523,0,10-4.478,10-10V275h5c5.523,0,10-4.478,10-10v-35
+                                C490,224.478,485.523,220,480,220z M140,470H20v-85h120V470z M140,365H20V20h120V365z M230,470h-70V20h120v200h-75
+                                c-5.523,0-10,4.478-10,10v35c0,5.522,4.477,10,10,10h10v165c0,5.522,4.477,10,10,10h5V470z M265,470h-15v-20h15V470z M440,470
+                                h-15v-20h15V470z M455,430H235v-70h220V430z M455,340H235v-65h220V340z M470,255H215v-15h255V255z"/>
+                            <rect x="330" y="295" width="30" height="20"/>
+                            <rect x="330" y="380" width="30" height="20"/>
+                            <rect x="180" y="160" width="20" height="40"/>
+                            <rect x="100" y="160" width="20" height="40"/>
+                            <rect x="65" y="415" width="30" height="20"/>
+                        </g>
+                    </g>
+                </g>
+            </svg>
+            <span class="boton-text">Muebles</span>
+        </div>
+    </a>
+</div>
+
+</body>
+</html>
