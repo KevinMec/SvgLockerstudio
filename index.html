@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Duck Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <div id="duck-container">
+            <div id="duck"></div>
+            <div id="speech-bubble" class="hidden">
+                <p id="note-text"></p>
+                <div id="note-nav">
+                    <button id="prev-note" title="Previous Note">&lt;</button>
+                    <button id="delete-note" title="Delete Note">X</button>
+                    <button id="next-note" title="Next Note">&gt;</button>
+                </div>
+            </div>
+        </div>
+        <div id="add-note-form" class="hidden">
+            <input type="text" id="note-input" placeholder="Your new note...">
+            <button id="save-note">Save</button>
+        </div>
+        <div id="clock-container">
+            <div id="clock">12:00:00</div>
+        </div>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
